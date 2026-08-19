@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Personal/biometric data - never commit real photos, logs, or trained models
+images/*
+!images/.gitkeep
+attendance/*
+!attendance/.gitkeep
+models/*
+!models/.gitkeep
+*.csv
